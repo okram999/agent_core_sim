@@ -1,0 +1,10 @@
+{
+  "agent_name": "returns_refunds_agent",
+  "agent_arn": "arn:aws:bedrock-agentcore:us-west-2:219117025414:runtime/returns_refunds_agent-I3Wsx137KJ",
+  "region": "us-west-2",
+  "execution_role": "arn:aws:iam::219117025414:role/returns-agent-runtime-execution-role",
+  "memory_id": "returns_refunds_memory-00ECAMCwc0",
+  "gateway_id": "returnsrefundsgateway-h1k7l23efi",
+  "kb_id": "HLWRMMLJS5",
+  "entrypoint": "17_runtime_agent.py"
+}

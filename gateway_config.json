@@ -1,0 +1,11 @@
+{
+  "gateway_id": "returnsrefundsgateway-h1k7l23efi",
+  "gateway_arn": "arn:aws:bedrock-agentcore:us-west-2:219117025414:gateway/returnsrefundsgateway-h1k7l23efi",
+  "gateway_url": "https://returnsrefundsgateway-h1k7l23efi.gateway.bedrock-agentcore.us-west-2.amazonaws.com/mcp",
+  "gateway_name": "ReturnsRefundsGateway",
+  "region": "us-west-2",
+  "role_arn": "arn:aws:iam::219117025414:role/returns-agent-gateway-role",
+  "target_id": "QEBUWIPG6I",
+  "target_name": "OrderLookup",
+  "lambda_arn": "arn:aws:lambda:us-west-2:219117025414:function:OrderLookupFunction"
+}

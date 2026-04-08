@@ -1,0 +1,7 @@
+{
+  "knowledge_base_id": "HLWRMMLJS5",
+  "source": "cloudformation",
+  "stack_name": "knowledgebase",
+  "output_key": "KnowledgeBaseId",
+  "region": "us-west-2"
+}

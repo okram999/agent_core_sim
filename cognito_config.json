@@ -1,0 +1,14 @@
+{
+  "user_pool_id": "us-west-2_JSC9dPEzU",
+  "domain_prefix": "returns-agent-20ec93fd",
+  "client_id": "ufto9p1qkgonnvpmc2saifqov",
+  "client_secret": "<YOUR_COGNITO_CLIENT_SECRET>",
+  "token_endpoint": "https://returns-agent-20ec93fd.auth.us-west-2.amazoncognito.com/oauth2/token",
+  "discovery_url": "https://cognito-idp.us-west-2.amazonaws.com/us-west-2_JSC9dPEzU/.well-known/openid-configuration",
+  "region": "us-west-2",
+  "resource_uri": "https://returns-agent-gateway",
+  "scopes": [
+    "https://returns-agent-gateway/read",
+    "https://returns-agent-gateway/write"
+  ]
+}

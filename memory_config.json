@@ -1,0 +1,21 @@
+{
+  "memory_id": "returns_refunds_memory-00ECAMCwc0",
+  "memory_name": "returns_refunds_memory",
+  "description": "Stores customer interactions, preferences, and return history",
+  "region": "us-west-2",
+  "status": "ACTIVE",
+  "strategies": [
+    {
+      "name": "ConversationSummary",
+      "type": "summaryMemoryStrategy"
+    },
+    {
+      "name": "CustomerPreferences",
+      "type": "userPreferenceMemoryStrategy"
+    },
+    {
+      "name": "ReturnHistory",
+      "type": "semanticMemoryStrategy"
+    }
+  ]
+}
